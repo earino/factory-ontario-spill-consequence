@@ -1,0 +1,51 @@
+{
+  "name": "ontario-spill-consequence",
+  "description": "Will a spill reported to Ontario's Spills Action Centre be assessed as having a moderate-or-worse health/environmental consequence?",
+  "target": "moderate_or_worse_consequence",
+  "positive_label": 1,
+  "id_columns": [
+    "reference_number"
+  ],
+  "columns": [
+    "reference_number",
+    "report_datetime",
+    "contaminant_name",
+    "contaminant_amount",
+    "contaminant_unit",
+    "material_type",
+    "receiving_media",
+    "sector_type",
+    "source_type",
+    "incident_event",
+    "incident_reason",
+    "site_municipality",
+    "report_month",
+    "report_hour",
+    "moderate_or_worse_consequence"
+  ],
+  "rows": {
+    "train": 7304,
+    "eval": 6988,
+    "holdout": 6868
+  },
+  "positive_rate": {
+    "train": 0.038472070098576124,
+    "eval": 0.035346307956496854,
+    "holdout": 0.03363424577751893
+  },
+  "split": {
+    "eval": {
+      "end": "2025-01-01T00:00:00.000",
+      "start": "2024-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "end": "2026-01-01T00:00:00.000",
+      "start": "2025-01-01T00:00:00.000"
+    },
+    "train": {
+      "end": "2024-01-01T00:00:00.000",
+      "start": "2023-01-01T00:00:00.000"
+    }
+  },
+  "split_description": "Fixed chronological boundaries by report date after deduplication on Reference Number: train = 2023-01-01 through 2023-12-31; eval = 2024-01-01 through 2024-12-31; holdout = 2025-01-01 through 2025-12-31. No embargo is used because each row is an independent spill and no lag or rolling-history features are constructed; reports are assigned to the year of Date Reported even if they appear in an adjacent annual file."
+}

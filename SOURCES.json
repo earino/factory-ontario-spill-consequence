@@ -1,0 +1,37 @@
+{
+  "publisher-terms.snapshot": {
+    "url": "https://www.ontario.ca/page/open-government-licence-ontario",
+    "bytes": 95315,
+    "sha256": "1ce924c5d641032462a5760c9b6e18852e2446bd2971754a25bbf3578d868b5e",
+    "retrieved_at_unix": 1796124846.705152,
+    "transport_attempts": 1
+  },
+  "publisher-documentation.snapshot": {
+    "url": "https://data.ontario.ca/dataset/environmental-occurrences-and-spills",
+    "bytes": 47214,
+    "sha256": "4d4677853cc9d7e3e202b5836e107ca9d99843559f7206d6dd54f32d52b9c87a",
+    "retrieved_at_unix": 1796124847.878553,
+    "transport_attempts": 1
+  },
+  "spill_occurrences_2023.xlsx": {
+    "url": "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2023.xlsx",
+    "bytes": 1014666,
+    "sha256": "501c5076576854128d900e5c2233c26385c030b7cdcf31c00616f68d7296e9bf",
+    "retrieved_at_unix": 1796124848.5806975,
+    "transport_attempts": 1
+  },
+  "spill_occurrences_2024.xlsx": {
+    "url": "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2024.xlsx",
+    "bytes": 971806,
+    "sha256": "7ade3e224fd186c047e74c9b6062262fa674f52f6ffd1a3e0ed877c4cb67b9ce",
+    "retrieved_at_unix": 1796124851.4829462,
+    "transport_attempts": 1
+  },
+  "spill_occurrences_2025.csv": {
+    "url": "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2025.csv",
+    "bytes": 2570147,
+    "sha256": "e72d694a60d10a1180fd6db5ad0db58d5b16c140b6c80a0176979b742ca4c725",
+    "retrieved_at_unix": 1796124854.2975898,
+    "transport_attempts": 1
+  }
+}

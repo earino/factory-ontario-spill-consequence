@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "terms_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+  "terms_sha256": "1ce924c5d641032462a5760c9b6e18852e2446bd2971754a25bbf3578d868b5e",
+  "documentation_url": "https://data.ontario.ca/dataset/environmental-occurrences-and-spills",
+  "documentation_sha256": "4d4677853cc9d7e3e202b5836e107ca9d99843559f7206d6dd54f32d52b9c87a",
+  "quoted_excerpt": "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below.",
+  "excerpt_found": true,
+  "excerpt_match": "contiguous",
+  "scope": "Captured publisher bytes and quote presence; semantic applicability reviewed separately"
+}

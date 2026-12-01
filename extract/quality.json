@@ -1,0 +1,378 @@
+{
+  "carry_columns": [
+    "report_datetime"
+  ],
+  "evaluation_contract": {
+    "access": "isolated_rows",
+    "cross_row_audit": {
+      "auxiliary_files_review": "Only public/train.csv, public/eval.csv and private/holdout.csv are written. No label-derived rates, lookup tables, or answer scaffolds are shipped.",
+      "probes": [],
+      "rationale": "Spill reports are independent rows. No group-rate columns are emitted. Any downstream group-rate control must use training labels only and must exclude scored eval/holdout labels, including matured earlier holdout labels."
+    },
+    "feature_evidence": {
+      "contaminant_amount": {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "source": "Ontario SAC annual spill files 2023-2025 and publisher metadata",
+        "status": "assumed"
+      },
+      "contaminant_name": {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "source": "Ontario SAC annual spill files 2023-2025 and publisher metadata",
+        "status": "assumed"
+      },
+      "contaminant_unit": {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "source": "Ontario SAC annual spill files 2023-2025 and publisher metadata",
+        "status": "assumed"
+      },
+      "incident_event": {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "source": "Ontario SAC annual spill files 2023-2025 and publisher metadata",
+        "status": "assumed"
+      },
+      "incident_reason": {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "source": "Ontario SAC annual spill files 2023-2025 and publisher metadata",
+        "status": "assumed"
+      },
+      "material_type": {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "source": "Ontario SAC annual spill files 2023-2025 and publisher metadata",
+        "status": "assumed"
+      },
+      "receiving_media": {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "source": "Ontario SAC annual spill files 2023-2025 and publisher metadata",
+        "status": "assumed"
+      },
+      "reference_number": {
+        "availability": "Stable record identifier present in current annual files and checked nonempty and unique after dedupe; used only as ID, not a feature. Historical availability assumed.",
+        "source": "Ontario SAC annual spill files 2023-2025",
+        "status": "assumed"
+      },
+      "report_datetime": {
+        "availability": "Date and time fields are present in current annual files; report_datetime is derived from Date Reported and Time Reported, carried as the row time key, and blank time is rendered as midnight without supplying a report_hour value. Historical availability assumed.",
+        "source": "Derived from Date Reported and Time Reported in the annual files",
+        "status": "assumed"
+      },
+      "report_hour": {
+        "availability": "Derived from current annual-file timestamps; blank when time is missing. Full-row historical availability is assumed, not verified.",
+        "source": "Derived from Time Reported in the annual files",
+        "status": "assumed"
+      },
+      "report_month": {
+        "availability": "Derived from current annual-file timestamps; full-row historical availability is assumed, not verified.",
+        "source": "Derived from Date Reported in the annual files",
+        "status": "assumed"
+      },
+      "sector_type": {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "source": "Ontario SAC annual spill files 2023-2025 and publisher metadata",
+        "status": "assumed"
+      },
+      "site_municipality": {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "source": "Ontario SAC annual spill files 2023-2025 and publisher metadata",
+        "status": "assumed"
+      },
+      "source_type": {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "source": "Ontario SAC annual spill files 2023-2025 and publisher metadata",
+        "status": "assumed"
+      }
+    },
+    "limitations": [
+      "Only the 2023-2025 annual files are in scope; the 2003-2022 schema is excluded.",
+      "Publisher metadata still describes an older consequence scale; observed 2023-2025 values are used, but the metadata has not been updated.",
+      "Health/Environment Consequence is a post-report SAC assessment, not an independent audit; assessor and regional practice may vary.",
+      "Current-vintage completed reports may be revised; no full-row availability ledger proves what was known at the exact report instant.",
+      "No publication date, closure date, or assessor lag is available; timing.observations is empty rather than invented.",
+      "Municipality is the only location field; there are no coordinates for fine-grained exposure analysis.",
+      "Amount units are mixed and retained as text; no unit conversion is attempted.",
+      "Unknown/N/A and unrecognized consequence values are excluded from the labeled cohort and never mapped to 0.",
+      "Class imbalance is likely; no label-derived group rates or auxiliary evaluation files are shipped.",
+      "Persistence is not applicable because spill reports are independent events."
+    ],
+    "selection": {
+      "evidence": "Date Reported, Time Reported, and initial-report attributes define the decision instant. The label is the post-report Health/Environment Consequence. Rows are retained only when that consequence is known, so label availability conditions the cohort, but no feature, threshold, or split is chosen from outcomes.",
+      "kind": "prediction_time"
+    },
+    "training_label_timing": "unverified",
+    "use": "retrospective_research",
+    "vintage": {
+      "evidence": "2023-2025 annual files downloaded at construction; completed reports may be revised and no historical availability ledger exists.",
+      "kind": "current_snapshot"
+    }
+  },
+  "event_key_column": "report_datetime",
+  "expected_duplicate_ids": 0,
+  "features": [
+    "contaminant_name",
+    "contaminant_amount",
+    "contaminant_unit",
+    "material_type",
+    "receiving_media",
+    "sector_type",
+    "source_type",
+    "incident_event",
+    "incident_reason",
+    "site_municipality",
+    "report_month",
+    "report_hour"
+  ],
+  "features_documented_at": "prediction_time",
+  "high_cardinality_columns": [
+    "contaminant_name",
+    "site_municipality",
+    "report_datetime"
+  ],
+  "id_columns": [
+    "reference_number"
+  ],
+  "label_source_columns": [
+    "Health/Environment Consequence"
+  ],
+  "measurements": [
+    {
+      "column": "contaminant_amount",
+      "frame": "Reported discharge quantity as published; zero is a real zero, blank and 'other - see notes' are not zero",
+      "unit": "mixed published units (litre, kilogram, cubic metre, gram, etc.)"
+    },
+    {
+      "column": "report_hour",
+      "frame": "Clock hour of the initial report from Time Reported; blank when time is missing, never imputed as zero",
+      "unit": "hour of day (0-23)"
+    }
+  ],
+  "name": "ontario-spill-consequence",
+  "positive_label": 1,
+  "post_hoc_columns": [
+    "Health/Environment Consequence",
+    "Environmental Impact"
+  ],
+  "source": {
+    "attribution": "Contains information licensed under the Open Government Licence - Ontario.",
+    "dataset_id": "ontario-spill-consequence",
+    "documentation_url": "https://data.ontario.ca/dataset/environmental-occurrences-and-spills",
+    "license": "Open Government Licence - Ontario",
+    "publisher": "Government of Ontario - Ministry of the Environment, Conservation and Parks (Spills Action Centre)",
+    "terms_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+    "urls": [
+      "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2023.xlsx",
+      "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2024.xlsx",
+      "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2025.csv"
+    ]
+  },
+  "split_windows": {
+    "eval": {
+      "end": "2025-01-01T00:00:00.000",
+      "start": "2024-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "end": "2026-01-01T00:00:00.000",
+      "start": "2025-01-01T00:00:00.000"
+    },
+    "train": {
+      "end": "2024-01-01T00:00:00.000",
+      "start": "2023-01-01T00:00:00.000"
+    }
+  },
+  "splits": {
+    "train": "public/train.csv",
+    "eval": "public/eval.csv",
+    "holdout": "private/holdout.csv"
+  },
+  "target": "moderate_or_worse_consequence",
+  "task": {
+    "decision_user": "Spills Action Centre duty officer or environmental emergency responder deciding whether to escalate field response, public-health notification, or downstream water-user warning.",
+    "features": [
+      {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2025.csv",
+        "meaning": "Published name of the discharged substance; free text and high cardinality; blank rows are outside the population.",
+        "name": "contaminant_name"
+      },
+      {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2025.csv",
+        "meaning": "Reported quantity as published, retained as text because units vary and entries such as '0' and 'other - see notes' are meaningful; blanks stay missing and are not zero-filled.",
+        "name": "contaminant_amount"
+      },
+      {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2025.csv",
+        "meaning": "Published unit for the reported quantity; mixed units are not converted.",
+        "name": "contaminant_unit"
+      },
+      {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/metadata/opendata/Spills_metadata_EN.pdf",
+        "meaning": "Broad material class such as Oil, Chemicals, Wastes, Gases/Particulate, or Miscellaneous.",
+        "name": "material_type"
+      },
+      {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/metadata/opendata/Spills_metadata_EN.pdf",
+        "meaning": "Reported receiving medium or combination such as Land, Surface Water, or Air; blank rows are outside the population.",
+        "name": "receiving_media"
+      },
+      {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/metadata/opendata/Spills_metadata_EN.pdf",
+        "meaning": "Industry or sector of the source, NAICS-aligned since 2021.",
+        "name": "sector_type"
+      },
+      {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/metadata/opendata/Spills_metadata_EN.pdf",
+        "meaning": "Equipment or source category such as tank, pipeline, or motor vehicle.",
+        "name": "source_type"
+      },
+      {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/metadata/opendata/Spills_metadata_EN.pdf",
+        "meaning": "Event type such as leak/break, accident/collision, overflow/surcharge, or fire.",
+        "name": "incident_event"
+      },
+      {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/metadata/opendata/Spills_metadata_EN.pdf",
+        "meaning": "Reported cause such as equipment failure, human error, or severe weather.",
+        "name": "incident_reason"
+      },
+      {
+        "availability": "Present in current annual files and described as an initial-report field; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2025.csv",
+        "meaning": "Municipality where the spill was reported; coarse location with no coordinates.",
+        "name": "site_municipality"
+      },
+      {
+        "availability": "Derived from Date Reported in current annual files; full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2025.csv",
+        "meaning": "Calendar month of the initial report derived from Date Reported.",
+        "name": "report_month"
+      },
+      {
+        "availability": "Derived from Time Reported in current annual files; blank if time is missing and never imputed as zero. Full-row historical availability is assumed, not verified.",
+        "evidence_url": "https://files.ontario.ca/moe_mapping/downloads/4Other/SAC/spill_occurrences_2025.csv",
+        "meaning": "Clock hour of the initial report derived from Time Reported; blank if time is missing and never imputed as zero.",
+        "name": "report_hour"
+      }
+    ],
+    "outcome_horizon": "From the initial report to the completed SAC report included in the same annual file; the publisher does not provide a separate closure date or a fixed number of days.",
+    "population": "All records in the publisher's 2023, 2024 and 2025 annual spill files with a nonempty Reference Number, a parseable Date Reported in 2023-01-01 through 2025-12-31, a nonmissing Contaminant Name, and a nonmissing Receiving Media. The labeled cohort further requires Health/Environment Consequence to be a recognized value: Not Anticipated or Low are negative; Moderate or High are positive. Unknown/N/A and any unrecognized consequence values are excluded from the labeled cohort, counted, and never assigned a negative label.",
+    "prediction_time": "At the initial spill report, using Date Reported and Time Reported and initial-report attributes; the post-report Health/Environment Consequence, Environmental Impact, and any outcome-derived fields are not inputs.",
+    "question": "Will a spill reported to Ontario's Spills Action Centre be assessed as having a moderate-or-worse health/environmental consequence?",
+    "simple_references": "Majority-class baseline; train-only sector/source base rates; municipality identity and calendar month/hour controls. Persistence is not applicable because spill reports are independent events with no natural prior-outcome state.",
+    "split_policy": "Fixed chronological boundaries by report date after deduplication on Reference Number: train = 2023-01-01 through 2023-12-31; eval = 2024-01-01 through 2024-12-31; holdout = 2025-01-01 through 2025-12-31. No embargo is used because each row is an independent spill and no lag or rolling-history features are constructed. Reports are assigned by Date Reported, not by file name.",
+    "target": "Binary: 1 for Moderate or High; 0 for Low or Not Anticipated; Unknown/N/A and all other consequence values are excluded from the labeled cohort, counted, and never assigned 0.",
+    "title": "Will a reported Ontario spill be assessed as a moderate-or-worse health/environmental consequence?",
+    "usefulness": "The consequence assessment is post-report, so a model using only report-time attributes can help SAC triage which spills need field follow-up, health-unit notification, or water-user warning. It is not a copy of a field: the label is a later assessment, while the inputs are the contaminant, amount, media, sector, source, event, reason, location and timing known when the call is taken."
+  },
+  "time_column": "report_datetime",
+  "timing": {
+    "features": {
+      "period": null,
+      "published_days_after_period_end": null,
+      "source_kind": "administrative_record"
+    },
+    "observations": [],
+    "prediction_instant": {
+      "citation": "Date Reported and Time Reported on the spill record; no reporting period or publication lag is used.",
+      "days_after_period_end": null,
+      "kind": "event_time",
+      "period": null
+    },
+    "row_selection": {
+      "fields": [
+        "reference_number",
+        "date_reported",
+        "time_reported",
+        "contaminant_name",
+        "receiving_media",
+        "health_environment_consequence"
+      ],
+      "rule": "Keep records with a nonempty Reference Number, a parseable Date Reported in 2023-01-01 through 2025-12-31, a nonmissing Contaminant Name, and a nonmissing Receiving Media. The labeled cohort further requires a recognized consequence value; Unknown/N/A and unrecognized values are excluded and counted. No feature, threshold, or split is selected from outcomes."
+    }
+  },
+  "unit_validation": {
+    "checks": 1,
+    "mismatches": 0,
+    "source": "source-checks.json: unit checks",
+    "evidence_sha256": "1e3cd418f9407d66e3c262a9fc56368bca5b000153989f324d4878bf7fc1dffc"
+  },
+  "positive_events": {
+    "train": {
+      "positives": 281,
+      "distinct_events": 167
+    },
+    "eval": {
+      "positives": 247,
+      "distinct_events": 169
+    },
+    "holdout": {
+      "positives": 231,
+      "distinct_events": 174
+    }
+  },
+  "adversarial_battery": {
+    "version": "1.0.0",
+    "ok": true,
+    "input_digest": "989fd1fd357e322504277c73047cf284b81183ef219454edfd92b4a668284fe0",
+    "code": {
+      "artifact_scrub.py": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+      "leakage_battery.py": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+      "recovery_recipes.py": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "freeze_sha256": "f539d36a5146cb25268d0912317c67afc671add3bcfc0b7dfb7ec71f65da2916",
+    "all_results_sha256": "62e60cb28b51dc0694272e24e6440a8012db5ba0e2bfe165e11d37821e2ed52f",
+    "detail_files": {
+      "results-0000.jsonl": {
+        "sha256": "7c3eaa808571063e0eee19a5a683cac57cf2ba42a41af9d7dd26b2ca00f04c80",
+        "bytes": 245648
+      },
+      "results-0001.jsonl": {
+        "sha256": "aae45361d627f6c976aedda9a46b654615c0d486bf7e91ba909f9b728de0dc60",
+        "bytes": 138120
+      }
+    },
+    "exact": [],
+    "failures": [],
+    "flags": [
+      {
+        "name": "lookup:material_type+receiving_media",
+        "kind": "supervised",
+        "split": "holdout",
+        "sha256": "1adc860af061fa6ce353f612c86c60870fbbf47133cefcb7c7ab4eef1fbeb096",
+        "rows": 6868,
+        "covered": 10,
+        "errors": null,
+        "auc_covered": 1.0,
+        "auc_full": 0.4985164501512249
+      }
+    ],
+    "flag_count": 1,
+    "attempted": {
+      "heuristic": 80,
+      "statistical": 1244,
+      "supervised": 420
+    },
+    "constant_or_uncovered": {
+      "heuristic": 51,
+      "statistical": 90,
+      "supervised": 116
+    },
+    "scope": {
+      "donors": [
+        "self",
+        "all"
+      ],
+      "exploratory_keys": 8,
+      "exploratory_operands": 8,
+      "max_columns": 128,
+      "scored_labels_read": false,
+      "tokens_per_column": 80,
+      "train_labels": "supervised controls only"
+    }
+  }
+}

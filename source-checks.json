@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "check": "annual source file exists for 2023",
+      "observed": "1014666 bytes at spill_occurrences_2023.xlsx",
+      "expected": "nonempty downloaded annual file",
+      "passed": true
+    },
+    {
+      "check": "header mapping for 2023",
+      "observed": "selected member spill_occurrences_2023.xlsx sheet MECP Reported Spills 2023 header_row_1 with 25 columns and 14 mapped fields",
+      "expected": "a table member exposing all declared publisher fields with at least one data row",
+      "passed": true
+    },
+    {
+      "check": "annual source rows for 2023",
+      "observed": "7348 rows in spill_occurrences_2023.xlsx sheet MECP Reported Spills 2023 header_row_1",
+      "expected": "nonempty annual data table",
+      "passed": true
+    },
+    {
+      "check": "annual source file exists for 2024",
+      "observed": "971806 bytes at spill_occurrences_2024.xlsx",
+      "expected": "nonempty downloaded annual file",
+      "passed": true
+    },
+    {
+      "check": "header mapping for 2024",
+      "observed": "selected member spill_occurrences_2024.xlsx sheet MECP Reported Spills 2024 header_row_1 with 25 columns and 14 mapped fields",
+      "expected": "a table member exposing all declared publisher fields with at least one data row",
+      "passed": true
+    },
+    {
+      "check": "annual source rows for 2024",
+      "observed": "7007 rows in spill_occurrences_2024.xlsx sheet MECP Reported Spills 2024 header_row_1",
+      "expected": "nonempty annual data table",
+      "passed": true
+    },
+    {
+      "check": "annual source file exists for 2025",
+      "observed": "2570147 bytes at spill_occurrences_2025.csv",
+      "expected": "nonempty downloaded annual file",
+      "passed": true
+    },
+    {
+      "check": "header mapping for 2025",
+      "observed": "selected member spill_occurrences_2025.csv csv encoding latin-1 with 25 columns and 14 mapped fields",
+      "expected": "a table member exposing all declared publisher fields with at least one data row",
+      "passed": true
+    },
+    {
+      "check": "annual source rows for 2025",
+      "observed": "6868 rows in spill_occurrences_2025.csv csv encoding latin-1",
+      "expected": "nonempty annual data table",
+      "passed": true
+    },
+    {
+      "check": "frozen population fields and report window",
+      "observed": "21223 eligible rows of 21223 raw rows; 0 otherwise-populated rows outside 2023-2025 excluded; missing id 0, unparseable date 0, missing contaminant name 0, missing receiving media 0",
+      "expected": "nonempty Reference Number, parseable Date Reported in 2023-2025, nonmissing Contaminant Name and Receiving Media",
+      "passed": true
+    },
+    {
+      "check": "reference number uniqueness after source-year dedupe",
+      "observed": "21223 unique IDs from 21223 eligible rows; 0 duplicate rows removed; distinct IDs 21223",
+      "expected": "one row per Reference Number",
+      "passed": true
+    },
+    {
+      "check": "consequence label mapping and exclusions",
+      "observed": "counts {'low': 17589, 'not anticipated': 2812, 'moderate': 740, 'unknown n a': 63, 'high': 19}; excluded unrecognized or unknown values ['unknown n a']; labeled rows 21160",
+      "expected": "Low and Not Anticipated map to zero; Moderate and High map to one; Unknown and every other value are excluded and never negative",
+      "passed": true
+    },
+    {
+      "check": "fixed chronological split rows",
+      "observed": "{'train': 7304, 'eval': 6988, 'holdout': 6868}",
+      "expected": "nonempty train 2023, eval 2024, holdout 2025 by report date",
+      "passed": true
+    },
+    {
+      "check": "binary target values",
+      "observed": "[0, 1]",
+      "expected": "target values subset of zero and one",
+      "passed": true
+    },
+    {
+      "check": "post-report columns excluded from features",
+      "observed": "output columns ['reference_number', 'report_datetime', 'contaminant_name', 'contaminant_amount', 'contaminant_unit', 'material_type', 'receiving_media', 'sector_type', 'source_type', 'incident_event', 'incident_reason', 'site_municipality', 'report_month', 'report_hour', 'moderate_or_worse_consequence']; post-report names present []",
+      "expected": "no consequence or environmental-impact source column is used as a feature",
+      "passed": true
+    },
+    {
+      "check": "derived report hour and month unit frame",
+      "kind": "unit",
+      "observed": "report hour range [0, 23] on 21160 rows; report month range [1, 12] on 21160 rows",
+      "expected": "report hour is an integer clock hour from zero through 23 and report month is an integer calendar month from one through 12; blanks stay blank",
+      "passed": true
+    },
+    {
+      "check": "output file public/train.csv",
+      "observed": "1297949 bytes with columns ['reference_number', 'report_datetime', 'contaminant_name', 'contaminant_amount', 'contaminant_unit', 'material_type', 'receiving_media', 'sector_type', 'source_type', 'incident_event', 'incident_reason', 'site_municipality', 'report_month', 'report_hour', 'moderate_or_worse_consequence']",
+      "expected": "nonempty CSV whose header exactly equals ['reference_number', 'report_datetime', 'contaminant_name', 'contaminant_amount', 'contaminant_unit', 'material_type', 'receiving_media', 'sector_type', 'source_type', 'incident_event', 'incident_reason', 'site_municipality', 'report_month', 'report_hour', 'moderate_or_worse_consequence']",
+      "passed": true
+    },
+    {
+      "check": "output file public/eval.csv",
+      "observed": "1244255 bytes with columns ['reference_number', 'report_datetime', 'contaminant_name', 'contaminant_amount', 'contaminant_unit', 'material_type', 'receiving_media', 'sector_type', 'source_type', 'incident_event', 'incident_reason', 'site_municipality', 'report_month', 'report_hour', 'moderate_or_worse_consequence']",
+      "expected": "nonempty CSV whose header exactly equals ['reference_number', 'report_datetime', 'contaminant_name', 'contaminant_amount', 'contaminant_unit', 'material_type', 'receiving_media', 'sector_type', 'source_type', 'incident_event', 'incident_reason', 'site_municipality', 'report_month', 'report_hour', 'moderate_or_worse_consequence']",
+      "passed": true
+    },
+    {
+      "check": "output file private/holdout.csv",
+      "observed": "1238319 bytes with columns ['reference_number', 'report_datetime', 'contaminant_name', 'contaminant_amount', 'contaminant_unit', 'material_type', 'receiving_media', 'sector_type', 'source_type', 'incident_event', 'incident_reason', 'site_municipality', 'report_month', 'report_hour', 'moderate_or_worse_consequence']",
+      "expected": "nonempty CSV whose header exactly equals ['reference_number', 'report_datetime', 'contaminant_name', 'contaminant_amount', 'contaminant_unit', 'material_type', 'receiving_media', 'sector_type', 'source_type', 'incident_event', 'incident_reason', 'site_municipality', 'report_month', 'report_hour', 'moderate_or_worse_consequence']",
+      "passed": true
+    }
+  ]
+}
