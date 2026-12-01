@@ -1,0 +1,317 @@
+{
+  "artifact_version": "bf8de4b465eb539b602b1fd8299f6a2e39c0eb183bb9b69b53c5f1f360076378",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 736,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "c70d4b60c70f284d3f88df3232cf7af8df9c3cacddb3320c0884febfc50a3305"
+    },
+    "LICENSE.md": {
+      "bytes": 990,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "d685075233c262466d8594a652afc0fabe8bcc5b070c44a033f1d85cb7a467fb"
+    },
+    "README.md": {
+      "bytes": 5027,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/README.md",
+      "hf_path": "README.md",
+      "sha256": "addd682775632c281878c7e68810c9479bb485c5c56783c8bea069ef3ac57b87"
+    },
+    "SOURCES.json": {
+      "bytes": 1538,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "00106e36440e2720447b8adce223b9cf1d03fb2736490661c1bea858411170fe"
+    },
+    "evaluation.json": {
+      "bytes": 1412,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "bbf4fddb6f37f4809a850426a9eca12ad838dbaa37c991174a6683f66f5fa43b"
+    },
+    "extract__meta.json": {
+      "bytes": 1652,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "711c6bc975c88b40847a2b678a40ea9e33ab80d2b86b0377a0f030b35d77c3cc"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 1238319,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "50641bc5594c6ec0e32cb23071fc9b126cb0fc103ea7b04bf1f494f85148ff8c"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 1244255,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "69094a185a152c96a73a89413bdae0fc1dbe2a46761d9068edd6617628bbcf78"
+    },
+    "extract__public__train.csv": {
+      "bytes": 1297949,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "dd9964b9a2aeb3f7a17fc0b37a3c2a1ff4e79b055a3463f11b8a772a29339ad3"
+    },
+    "extract__quality.json": {
+      "bytes": 20899,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "d11d98a92aa5a63e48f190bddd44a093ca5aa2c691f058fbc660eafb205adbf8"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 17618,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "a147080d05e858c72bf1c9cdf2cae250523cbf4d95162be5bba4e45b74235389"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 20820,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "c6a92b044115d30545e04b814d6ade18656bc66f3f4d5ff6941efcf3180bc6ad"
+    },
+    "reproduction__construction.json": {
+      "bytes": 21532,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "bb703ad441454b9686bf18db8a5faea7f27ef73a4ba57eb37aa368266263cb7a"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "e35c4baa4c2011881a1800bc56f18861bd486234571fff9076dd7e8bebf17cd7"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 14319,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "b30d74465a4dadf186d7cf1ca1e3ba3fd8a55731c6d4b17965cdeb71899af9af"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 5607,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 7033,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "1e3cd418f9407d66e3c262a9fc56368bca5b000153989f324d4878bf7fc1dffc"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 2250302,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "4a4beff8c8c0255af7f150e0a58377a0daeb1e0f84d316b54cc41b1b6ef4c493"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-ontario-spill-consequence/releases/download/v-76a7f3596fde4d9b/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.4918905218954407,
+      "Validation calendar_identity brier": 0.0342037062974498,
+      "Validation full_model auc": 0.7755141508215783,
+      "Validation full_model brier": 0.03322744171228019,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.034106716859310195
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "ontario-spill-consequence",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "Government of Ontario — Ministry of the Environment, Conservation and Parks (Spills Action Centre)",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-ontario-spill-consequence",
+  "hf_repository": "earino/factory-ontario-spill-consequence",
+  "licenses": {
+    "attribution": "Contains information licensed under the Open Government Licence – Ontario.",
+    "citation": "",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "Open Government Licence – Ontario"
+  },
+  "limitations": [
+    "Only 2023-2025 use the current Low/Moderate/Not Anticipated consequence field; the 2003-2022 file has a different, narrower schema and is excluded.",
+    "The 2022 metadata still describes Environmental Impact as Confirmed/Possible/Not Anticipated and Health/Environmental Consequence as a 0-6 scale; the 2023-2025 files instead use Low/Moderate/Not Anticipated, so the label mapping relies on observed values and the publisher has not updated the metadata.",
+    "The consequence is an SAC assessment, not an independent audit; assessor judgment and reporting practice may vary by region and year.",
+    "The files are a current-vintage snapshot of completed reports; fields may be revised after the fact, and the dataset does not prove what was known at the exact report instant.",
+    "Location is municipality-only and has no coordinates, limiting spatial features and any fine-grained exposure analysis.",
+    "Possible duplicate or overlapping reports exist; deduplicate by Reference Number. The 2023 resource page lists a data range through 2024, so assign records by Date Reported, not by file name.",
+    "The positive class is likely a minority; class imbalance should be reported and controlled with majority and sector/source baselines.",
+    "OGL-Ontario does not grant rights to personal information or third-party content; the selected fields avoid personal identifiers, but the licence is not a CC0 or public-domain dedication.",
+    "Only three annual splits are available; the 2025 holdout has no future-year external validation.",
+    "Only the 2023-2025 annual files are in scope; the 2003-2022 schema is excluded.",
+    "Publisher metadata still describes an older consequence scale; observed 2023-2025 values are used, but the metadata has not been updated.",
+    "Health/Environment Consequence is a post-report SAC assessment, not an independent audit; assessor and regional practice may vary.",
+    "Current-vintage completed reports may be revised; no full-row availability ledger proves what was known at the exact report instant.",
+    "No publication date, closure date, or assessor lag is available; timing.observations is empty rather than invented.",
+    "Municipality is the only location field; there are no coordinates for fine-grained exposure analysis.",
+    "Amount units are mixed and retained as text; no unit conversion is attempted.",
+    "Unknown/N/A and unrecognized consequence values are excluded from the labeled cohort and never mapped to 0.",
+    "Class imbalance is likely; no label-derived group rates or auxiliary evaluation files are shipped.",
+    "Persistence is not applicable because spill reports are independent events.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Will a spill reported to Ontario's Spills Action Centre be assessed as having a moderate-or-worse health/environmental consequence?",
+      "Population: All records in the publisher's 2023, 2024 and 2025 annual spill files with a nonempty Reference Number, a parseable Date Reported in 2023-01-01 through 2025-12-31, a nonmissing Contaminant Name, and a nonmissing Receiving Media. The labeled cohort further requires Health/Environment Consequence to be a recognized value: Not Anticipated or Low are negative; Moderate or High are positive. Unknown/N/A and any unrecognized consequence values are excluded from the labeled cohort, counted, and never assigned a negative label.",
+      "Target: Binary: 1 if Health/Environment Consequence is 'Moderate' or any more severe value such as 'High'; 0 if 'Low' or 'Not Anticipated'; records with 'Unknown / N/A' or any other value are excluded from the labeled cohort.",
+      "Prediction time: At the initial spill report, using Date Reported and Time Reported and initial-report attributes; the post-report Health/Environment Consequence, Environmental Impact, and any outcome-derived fields are not inputs.",
+      "Splits: Fixed chronological boundaries by report date after deduplication on Reference Number: train = 2023-01-01 through 2023-12-31; eval = 2024-01-01 through 2024-12-31; holdout = 2025-01-01 through 2025-12-31. No embargo is used because each row is an independent spill and no lag or rolling-history features are constructed; reports are assigned to the year of Date Reported even if they appear in an adjacent annual file.",
+      "Outcome horizon: From the initial report to the completed SAC report included in the same annual file; the dataset does not publish a separate closure date or a fixed number of days.",
+      "Inputs: contaminant_name: Published name of the discharged substance; free text and high cardinality; blank rows are outside the population.; contaminant_amount: Reported quantity as published, retained as text because units vary and entries such as '0' and 'other - see notes' are meaningful; blanks stay missing and are not zero-filled.; contaminant_unit: Published unit for the reported quantity; mixed units are not converted.; material_type: Broad material class such as Oil, Chemicals, Wastes, Gases/Particulate, or Miscellaneous.; receiving_media: Reported receiving medium or combination such as Land, Surface Water, or Air; blank rows are outside the population.; sector_type: Industry or sector of the source, NAICS-aligned since 2021.; source_type: Equipment or source category such as tank, pipeline, or motor vehicle.; incident_event: Event type such as leak/break, accident/collision, overflow/surcharge, or fire.; incident_reason: Reported cause such as equipment failure, human error, or severe weather.; site_municipality: Municipality where the spill was reported; coarse location with no coordinates.; report_month: Calendar month of the initial report derived from Date Reported.; report_hour: Clock hour of the initial report derived from Time Reported; blank if time is missing and never imputed as zero."
+    ],
+    "title": "Ontario Spill Consequence"
+  },
+  "publication_commits": {
+    "github": "789d76ad4e000e7df03f3f6bc3f6abea029d4dde",
+    "huggingface": "f4a18578d069e4c9e0e888fffbf6bd5bfaaab7d8"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "5e391783497e941b8787cb1e74f3904ae165516c8a822e43c436473cfbc7eeae",
+  "release_date": "2026-12-01",
+  "release_schema": "factory-1",
+  "release_tag": "v-76a7f3596fde4d9b",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "Government of Ontario — Ministry of the Environment, Conservation and Parks (Spills Action Centre)",
+    "url": "https://data.ontario.ca/dataset/environmental-occurrences-and-spills"
+  },
+  "splits": {
+    "eval": {
+      "rows": 6988
+    },
+    "holdout": {
+      "rows": 6868
+    },
+    "train": {
+      "rows": 7304
+    }
+  },
+  "summary": "Will a spill reported to Ontario's Spills Action Centre be assessed as having a moderate-or-worse health/environmental consequence?",
+  "task_type": "binary-classification",
+  "title": "Ontario Spill Consequence",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-ontario-spill-consequence",
+    "github_release": "https://github.com/earino/factory-ontario-spill-consequence/releases/tag/v-76a7f3596fde4d9b",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-ontario-spill-consequence",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-ontario-spill-consequence/tree/v-76a7f3596fde4d9b",
+    "version": "https://earino.github.io/factory-ontario-spill-consequence/versions/v-76a7f3596fde4d9b/",
+    "website": "https://earino.github.io/factory-ontario-spill-consequence/"
+  }
+}

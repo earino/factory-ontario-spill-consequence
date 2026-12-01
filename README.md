@@ -15,6 +15,14 @@ configs:
     path: extract/private/holdout.csv
 ---
 
+<!-- dataset-factory:links -->
+**Dataset Factory · v-76a7f3596fde4d9b**
+
+[Dataset website](https://earino.github.io/factory-ontario-spill-consequence/versions/v-76a7f3596fde4d9b/) · [GitHub release](https://github.com/earino/factory-ontario-spill-consequence/releases/tag/v-76a7f3596fde4d9b) · [Hugging Face](https://huggingface.co/datasets/earino/factory-ontario-spill-consequence/tree/v-76a7f3596fde4d9b) · [Catalogue](https://earino.github.io/dataset-factory-site/)
+
+Artifact: bf8de4b465eb539b602b1fd8299f6a2e39c0eb183bb9b69b53c5f1f360076378
+<!-- /dataset-factory:links -->
+
 # Will a reported Ontario spill be assessed as a moderate-or-worse health/environmental consequence?
 
 Will a spill reported to Ontario's Spills Action Centre be assessed as having a moderate-or-worse health/environmental consequence?
